@@ -1,6 +1,7 @@
 ---
 name: rust-patterns-architecture
 description: Use when designing, implementing, or reviewing Rust systems that require idiomatic patterns, sound architecture, ownership-safe APIs, FFI boundaries, and anti-pattern prevention.
+license: MIT
 ---
 
 # Rust Patterns and Architecture
@@ -67,5 +68,5 @@ When answering design or implementation questions, provide:
 
 ## Related Local Assets
 
-- `INSTALL.md` for portability and install prep
+- `agents/openai.yaml` for Codex UI metadata
 - `references/*` for deep dives loaded on demand
